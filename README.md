@@ -155,10 +155,6 @@ analyst = {
 
 <br/>
 
-📧 **Email:** your.email@gmail.com  
-💼 **LinkedIn:** [linkedin.com/in/yourname](https://linkedin.com/in/yourname)  
-🌐 **Portfolio:** [yourportfolio.com](https://yourportfolio.com)  
-📊 **Kaggle:** [kaggle.com/yourname](https://kaggle.com/yourname)
 
 <br/>
 
