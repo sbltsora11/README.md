@@ -10,7 +10,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="[https://github.com/YOUR_USERNAME](https://github.com/sbltsora11)">
     <img src="https://img.shields.io/badge/GitHub-YOUR_USERNAME-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=0969da&label=Profile+Views" alt="Profile views"/>
