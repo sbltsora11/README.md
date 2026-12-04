@@ -71,15 +71,6 @@
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=ffffff&color=1f2328&line=0969da&point=1f883d&area=true&hide_border=true" />
-
-</div>
-
----
 
 ## What I'm Working On
 
