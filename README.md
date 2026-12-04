@@ -49,17 +49,6 @@
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=1f2328&icon_color=0969da" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=1f2328" />
-
-</div>
-
----
 
 ## GitHub Streak
 
